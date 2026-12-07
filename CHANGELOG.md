@@ -16,3 +16,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Cumplimiento completo PC-IAC-001 a PC-IAC-026
 - Directorio `sample/` con ejemplo funcional Hub-Spoke
 - Patrón de transformación en `sample/locals.tf` (PC-IAC-026)
+- Directorio `iam-permissions/` con la política IAM mínima de despliegue (`phz-deployment-policy.json`) y su guía de asignación

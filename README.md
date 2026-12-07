@@ -51,6 +51,9 @@ El endpoint `ecr-dkr` requiere un registro wildcard (`*`) porque las imágenes D
 | terraform | >= 1.0.0 |
 | aws provider | >= 5.0.0 |
 
+## Permisos IAM
+La política mínima para desplegar el módulo y su guía de asignación están en [`iam-permissions/`](./iam-permissions/README.md).
+
 ## Uso
 
 ```hcl
